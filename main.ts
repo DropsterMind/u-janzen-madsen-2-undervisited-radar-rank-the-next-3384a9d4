@@ -7,6 +7,9 @@
 // selection policy: stay silent unless at least one game looks like a
 // genuine breakout candidate.
 
+// v2 weights: same 29-feature logistic model refit on all practice
+// rows with lighter regularization (lambda 0.02); leave-one-snapshot-out
+// practice mean about 0.660, versus about 0.615 for v1.
 const W = [
   -6.5283, 3.6456, -1.9385, -4.4042, -0.3274, 0.2344, -0.2731, -0.1563,
   0.3653, -2.5719, 0.4609, -0.3346, 3.7478, -0.3825, -3.1124, -1.7487,

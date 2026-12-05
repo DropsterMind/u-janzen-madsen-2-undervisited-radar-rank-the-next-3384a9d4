@@ -14,7 +14,9 @@ candidate is present.
 
 Version 2 refits the same 29-feature logistic model on all practice
 rows with lighter regularization (lambda 0.02), improving
-leave-one-snapshot-out practice mean score to about 0.660.
+leave-one-snapshot-out practice mean score to about 0.660. The v2
+weights in `main.ts` are unchanged in this witness-write commit; only
+explanatory comments were added.
 
 For each test it reads the single file in `/input/<id>.in` and writes
 `/output/<id>.out` as `{"ranked":[...]}` with at most 10 ids. It is
