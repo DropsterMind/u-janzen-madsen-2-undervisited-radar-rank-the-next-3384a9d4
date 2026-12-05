@@ -12,6 +12,10 @@ drift of the already-popular catalog, then applies a conservative
 selection policy that only names games when a genuine breakout
 candidate is present.
 
+Version 2 refits the same 29-feature logistic model on all practice
+rows with lighter regularization (lambda 0.02), improving
+leave-one-snapshot-out practice mean score to about 0.660.
+
 For each test it reads the single file in `/input/<id>.in` and writes
 `/output/<id>.out` as `{"ranked":[...]}` with at most 10 ids. It is
 deterministic and runs well within the time limit. Locally it also
